@@ -10,7 +10,7 @@
         <ul class="navigation-list">
           <li class="navigation-item">
             <a class="navigation-link" href="index.html">
-              <img class="page-header-logo" src="" alt="Логотип" />
+              <img class="page-header-logo" src="img/logo.png" alt="Логотип" />
             </a>
           </li>
           <li class="navigation-item">
@@ -25,12 +25,14 @@
         </ul>
         <ul class="navigation-list navigation-user">
           <li class="navigation-item">
+            <img src="img/search.svg" />
             <a class="navigation-link" href="#">
               <span class="visually-hidden">Поиск</span>
             </a>
           </li>
           <li class="navigation-item">
             <a class="navigation-link" href="#">
+              <img src="img/heart.svg" />
               <span class="visually-hidden"> В избранном </span>
               <p class="">12</p>
             </a>
@@ -49,7 +51,10 @@
           <h1 class="inner-header-title">Каталог</h1>
           <ul class="breadcrumbs">
             <li class="breadcrumbs-item">
-              <a class="breadcrumbs-link" href="index.html">Главная</a>
+              <img src="img/main-home.svg" />
+              <a class="breadcrumbs-link visually-hidden" href="index.html"
+                >Главная</a
+              >
             </li>
             <li class="breadcrumbs-item">
               <a class="breadcrumbs-link">Гостиницы</a>
@@ -140,12 +145,25 @@
 
             <legend class="catalog-filter-title">Стоимость, ₽:</legend>
             <label class="catalog-filter-label">
-              0 <input class="catalog-filter-input" type="number" name="min-price" placeholder="от">
+              0
+              <input
+                class="catalog-filter-input"
+                type="number"
+                name="min-price"
+                placeholder="от"
+              />
             </label>
 
             <label class="catalog-filter-label">
-              9000 <input class="catalog-filter-input" type="number" name="max-price" placeholder="до">
+              9000
+              <input
+                class="catalog-filter-input"
+                type="number"
+                name="max-price"
+                placeholder="до"
+              />
             </label>
+
             <button class="range-toggle toggle-min" type="button">
               <span class="visually-hidden">Изменить минимальную цену.</span>
             </button>
@@ -159,14 +177,16 @@
         </section>
       </section>
 
-      <section>
+      <section class="hotels-list">
         <select class="select-control" aria-label="Сортировка">
           <option value="popular">Сначала популярное</option>
           <option value="cheap">Сначала дешёвое</option>
           <option value="expensive">Сначала дорогое</option>
         </select>
         <a class="button" href="#">
-          <span class="visually-hidden button-mini">Показать мини-карточки</span>
+          <span class="visually-hidden button-mini"
+            >Показать мини-карточки</span
+          >
         </a>
         <a class="button" href="#">
           <span class="visually-hidden">Показать карточки</span>
@@ -174,10 +194,14 @@
         <a href="#" class="button button-light">
           <span class="visually-hidden">Показать список</span>
         </a>
-        <ul class="hostel-list">
+        <ul class="hotel-list">
           <li class="hostel-card">
             <a class="hostel-card-link" href="#">
-              <img class="hostel-card-image" src="#" alt="" />
+              <img
+                class="hostel-card-image"
+                src="img/amara.png"
+                alt="Amara Resort & Spa"
+              />
               <h3 class="hostel-card-title">Amara Resort & Spa</h3>
             </a>
             <p class="hostel-card-type">Гостиница</p>
@@ -190,7 +214,11 @@
 
           <li class="hostel-card">
             <a class="hostel-card-link" href="#">
-              <img class="hostel-card-image" src="#" alt="" />
+              <img
+                class="hostel-card-image"
+                src="img/villas.png"
+                alt="Villas at Poco Diablo"
+              />
               <h3 class="hostel-card-title">Villas at Poco Diablo</h3>
             </a>
             <p class="hostel-card-type">Гостиница</p>
@@ -203,7 +231,11 @@
 
           <li class="hostel-card">
             <a class="hostel-card-link" href="#">
-              <img class="hostel-card-image" src="#" alt="" />
+              <img
+                class="hostel-card-image"
+                src="img/desert.png"
+                alt="Desert Quail Inn"
+              />
               <h3 class="hostel-card-title">Desert Quail Inn</h3>
             </a>
             <p class="hostel-card-type">Гостиница</p>
@@ -216,7 +248,11 @@
 
           <li class="hostel-card">
             <a class="hostel-card-link" href="#">
-              <img class="hostel-card-image" src="#" alt="" />
+              <img
+                class="hostel-card-image"
+                src="img/greenTree.png"
+                alt="GreenTree Inn"
+              />
               <h3 class="hostel-card-title">GreenTree Inn</h3>
             </a>
             <p class="hostel-card-type">Гостиница</p>
@@ -273,16 +309,19 @@
         <ul class="footer-social-list">
           <li class="footer-social-item">
             <a class="button" href="#">
+              <img src="img/vk.svg" src="" />
               <span class="visually-hidden">ВКонтакте</span>
             </a>
           </li>
           <li class="footer-social-item">
             <a class="button" href="#">
+              <img src="img/tlg.svg" src="" />
               <span class="visually-hidden">Телеграм</span>
             </a>
           </li>
           <li class="footer-social-item">
             <a class="button" href="#">
+              <img src="img/YouTube.svg" src="" />
               <span class="visually-hidden">YouTube</span>
             </a>
           </li>
@@ -299,7 +338,7 @@
       <section class="footer-developer">
         <h2 class="page-footer-title">Разработчик</h2>
         <a class="htmlacademy-link" href="https://htmlacademy.ru/"
-          ><img src="#" alt="Логотип HTMLAcademy"
+          ><img src="img/logo-html.png" alt="Логотип HTMLAcademy"
         /></a>
       </section>
     </footer>
