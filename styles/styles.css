@@ -1,0 +1,288 @@
+@font-face {
+  font-family: "PT Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/pt-sans-regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Sans";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/pt-sans-bold.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Sans";
+  font-style: italic;
+  font-weight: 400;
+  src: url("../fonts/pt-sans-italic.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Sans";
+  font-style: italic;
+  font-weight: 700;
+  src: url("../fonts/pt-sans-bold-italic.woff2") format("woff2");
+  font-display: swap;
+}
+
+html {
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: "PT Sans", sans-serif;
+  font-size: 18px;
+  line-height: 21px;
+  color: #000;
+  background-color: #fff;
+  width: 1200px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  box-shadow: 0 4px 12px #000;
+}
+
+.navigation-link {
+  font-weight: 700;
+  text-align: center;
+  color: #000;
+  text-decoration: none;
+}
+
+.title-upper {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+  text-transform: uppercase;
+}
+
+.about-title,
+.advantages-title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 28px;
+  text-transform: uppercase;
+}
+.about-item,
+.advantages-item {
+  width: 400px;
+  height: 385px;
+  padding: 103px 85px;
+  gap: 10px;
+}
+.color-blue {
+  background-color: #82b3d3;
+}
+.color-lightgrey {
+  background-color: #83b3d31f;
+}
+.color-grey {
+  background-color: #83b3d333;
+}
+.subscribe {
+  color: #ffffff;
+  background-color: #82b3d3;
+  background-image: url("../img/subscribe-background.jpg");
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+}
+
+.link-button {
+  width: 160px;
+  height: 36px;
+  text-transform: uppercase;
+  background-color: #756157;
+  padding: 8px 50px;
+  border-radius: 4px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button {
+  width: 232px;
+  height: 52px;
+  text-transform: uppercase;
+  background-color: #82b3d3;
+  padding: 8px 50px;
+  border-radius: 4px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  border: 0;
+  font-size: 20px;
+}
+
+.hero-inner {
+  color: #ffffff;
+  background-color: #82b3d3;
+  background-image: url("../img/hero-inner-background.png");
+  background-size: 100% auto;
+  /*background-repeat: no-repeat;*/
+}
+
+.hotels-list {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+  text-transform: uppercase;
+}
+
+.button-none {
+  width: 232px;
+  height: 52px;
+  text-transform: uppercase;
+  padding: 8px 50px;
+  border-radius: 4px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  border: 0;
+  font-size: 20px;
+  background-color: transparent;
+}
+
+.footer-social-item {
+  width: 48px;
+  height: 40px;
+  padding: 10px;
+  gap: 10px;
+}
+
+.footer-contacts-phone {
+  font-size: 40px;
+  text-align: center;
+  text-decoration: none;
+  color: #000;
+  text-transform: uppercase;
+}
+
+.button-mini {
+  width: 48px;
+  height: 48px;
+}
+
+.breadcrumbs {
+  color: #fff;
+}
+
+.breadcrumbs-link {
+  color: inherit;
+}
+
+.catalog-filter-title {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.hostels-list {
+  font-size: 18px;
+  line-height: 21px;
+  font-weight: 400;
+  color: #333333;
+}
+
+.hostel-card {
+  background-color: #ffffff;
+  width: 340px;
+  height: 438px;
+  border: 1px;
+  padding: 20px;
+  gap: 16px;
+}
+
+.hostel-card-link {
+  text-decoration: none;
+}
+
+.hostel-card-title {
+  font-size: 24px;
+  line-height: 28px;
+  font-weight: 700;
+  color: #000;
+  text-align: left;
+  padding-left: 20px;
+}
+
+.hostel-card-type {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.hostel-card-price {
+  font-size: 18px;
+  line-height: 21px;
+  font-weight: 400;
+  text-align: right;
+  color: #333333;
+  padding-right: 20px;
+}
+
+.hostel-card-button-stars {
+  width: 140px;
+  height: 37px;
+  gap: 6px;
+}
+
+.hostel-card-button-raiting {
+  width: 140px;
+  height: 37px;
+  border-radius: 4px;
+  background-color: #f2f2f2;
+  padding: 9px;
+}
+
+.hostel-card-button {
+  width: 140px;
+  height: 36px;
+  text-transform: uppercase;
+  padding: 8px 25px;
+  margin: 0;
+  border-radius: 4px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+.hostel-card-button-about {
+  background-color: #756157;
+}
+
+.hostel-card-button-like {
+  background-color: #82b3d3;
+}
+
+.hostel-card-button-inlike {
+  background-color: #7db54f;
+}
+
+
+.pagination-item{
+  width: 60px;
+  height: 60px;
+  border-radius: 4px;
+}
+.pagination-link {
+  width: 15px;
+  color: #ffffff;
+  text-decoration: none;
+  line-height: 36px;
+  background-color: #82B3D3;
+  padding: 20px;
+}
+
+.pagination-current {
+  color: #242424;
+  background-color: #F2F2F2;
+}

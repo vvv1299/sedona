@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <title>Гостиницы</title>
+    <link rel="stylesheet" href="styles/styles.css" />
   </head>
   <body>
     <header class="page-header">
@@ -145,22 +146,22 @@
 
             <legend class="catalog-filter-title">Стоимость, ₽:</legend>
             <label class="catalog-filter-label">
-              0
               <input
                 class="catalog-filter-input"
                 type="number"
                 name="min-price"
                 placeholder="от"
+                value="0"
               />
             </label>
 
             <label class="catalog-filter-label">
-              9000
               <input
                 class="catalog-filter-input"
                 type="number"
                 name="max-price"
                 placeholder="до"
+                value="9000"
               />
             </label>
 
@@ -172,29 +173,31 @@
             </button>
 
             <button class="button" type="submit">Применить</button>
-            <button class="button" type="reset">Сбросить</button>
+            <button class="button-none" type="reset">Сбросить</button>
           </form>
         </section>
       </section>
 
-      <section class="hotels-list">
+      <section class="hostels-list">
+        <p class="hotels-list">Найдено гостиниц: 38</p>
         <select class="select-control" aria-label="Сортировка">
           <option value="popular">Сначала популярное</option>
           <option value="cheap">Сначала дешёвое</option>
           <option value="expensive">Сначала дорогое</option>
         </select>
-        <a class="button" href="#">
-          <span class="visually-hidden button-mini"
-            >Показать мини-карточки</span
-          >
+        <a class="button-mini" href="#">
+          <img src="img/mini-card.svg" />
+          <span class="visually-hidden"> Показать мини-карточки </span>
         </a>
-        <a class="button" href="#">
+        <a class="button-mini" href="#">
+          <img src="img/card.svg" />
           <span class="visually-hidden">Показать карточки</span>
         </a>
-        <a href="#" class="button button-light">
+        <a href="#" class="button-mini">
+          <img src="img/list.svg" />
           <span class="visually-hidden">Показать список</span>
         </a>
-        <ul class="hotel-list">
+        <ul class="hostels-list">
           <li class="hostel-card">
             <a class="hostel-card-link" href="#">
               <img
@@ -206,8 +209,12 @@
             </a>
             <p class="hostel-card-type">Гостиница</p>
             <p class="hostel-card-price">От 4000 ₽</p>
-            <a class="hostel-card-button-about button" href="#">Подробнее</a>
-            <a class="hostel-card-button-like button" href="#">В избранное</a>
+            <a class="hostel-card-button hostel-card-button-about" href="#"
+              >Подробнее</a
+            >
+            <a class="hostel-card-button hostel-card-button-like" href="#"
+              >В избранное</a
+            >
             <img class="hostel-card-button-stars" src="" alt="" />
             <p class="hostel-card-button-raiting">Рейтинг: 8,5</p>
           </li>
@@ -223,8 +230,12 @@
             </a>
             <p class="hostel-card-type">Гостиница</p>
             <p class="hostel-card-price">От 5000 ₽</p>
-            <a class="hostel-card-button-about button" href="#">Подробнее</a>
-            <a class="hostel-card-button-inlike button" href="#">В избранном</a>
+            <a class="hostel-card-button hostel-card-button-about" href="#"
+              >Подробнее</a
+            >
+            <a class="hostel-card-button hostel-card-button-inlike" href="#"
+              >В избранном</a
+            >
             <img class="hostel-card-button-stars" src="" alt="" />
             <p class="hostel-card-button-raiting">Рейтинг: 9,2</p>
           </li>
@@ -240,8 +251,12 @@
             </a>
             <p class="hostel-card-type">Гостиница</p>
             <p class="hostel-card-price">От 2500 ₽</p>
-            <a class="hostel-card-button-about button" href="#">Подробнее</a>
-            <a class="hostel-card-button-like button" href="#">В избранное</a>
+            <a class="hostel-card-button hostel-card-button-about" href="#"
+              >Подробнее</a
+            >
+            <a class="hostel-card-button hostel-card-button-like" href="#"
+              >В избранное</a
+            >
             <img class="hostel-card-button-stars" src="" alt="" />
             <p class="hostel-card-button-raiting">Рейтинг: 6,9</p>
           </li>
@@ -257,8 +272,12 @@
             </a>
             <p class="hostel-card-type">Гостиница</p>
             <p class="hostel-card-price">От 1500 ₽</p>
-            <a class="hostel-card-button-about button" href="#">Подробнее</a>
-            <a class="hostel-card-button-like button" href="#">В избранное</a>
+            <a class="hostel-card-button hostel-card-button-about" href="#"
+              >Подробнее</a
+            >
+            <a class="hostel-card-button hostel-card-button-like" href="#"
+              >В избранное</a
+            >
             <img class="hostel-card-button-stars" src="" alt="" />
             <p class="hostel-card-button-raiting">Рейтинг: 5,0</p>
           </li>
@@ -308,19 +327,19 @@
         <h2 class="visually-hidden">Социальные сети</h2>
         <ul class="footer-social-list">
           <li class="footer-social-item">
-            <a class="button" href="#">
+            <a href="#">
               <img src="img/vk.svg" src="" />
               <span class="visually-hidden">ВКонтакте</span>
             </a>
           </li>
           <li class="footer-social-item">
-            <a class="button" href="#">
+            <a href="#">
               <img src="img/tlg.svg" src="" />
               <span class="visually-hidden">Телеграм</span>
             </a>
           </li>
           <li class="footer-social-item">
-            <a class="button" href="#">
+            <a href="#">
               <img src="img/YouTube.svg" src="" />
               <span class="visually-hidden">YouTube</span>
             </a>

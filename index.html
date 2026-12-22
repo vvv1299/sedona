@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <title>HTML Academy: Седона</title>
+    <link rel="stylesheet" href="styles/styles.css" />
   </head>
   <body>
     <header class="page-header">
@@ -26,13 +27,13 @@
         <ul class="navigation-list navigation-user">
           <li class="navigation-item">
             <a class="navigation-link" href="#">
-              <img src="img/search.svg">
+              <img src="img/search.svg" />
               <span class="visually-hidden">Поиск</span>
             </a>
           </li>
           <li class="navigation-item">
             <a class="navigation-link" href="#">
-              <img src="img/heart.svg">
+              <img src="img/heart.svg" />
               <span class="visually-hidden"> В избранном </span>
               <p class="">12</p>
             </a>
@@ -47,68 +48,76 @@
     <main class="main-index">
       <section class="hero-image">
         <h1 class="visually-hidden">Добро пожаловать в Седону</h1>
-        <img class="welcome" src="img/welcome.png" alt="Добро пожаловать в Седону" />
+        <img
+          class="welcome"
+          src="img/welcome.png"
+          alt="Добро пожаловать в Седону"
+        />
       </section>
 
       <section class="hero-about">
-        <h2>Седона — небольшой городок в Аризоне, заслуживающий большего!</h2>
+        <h2 class="title-upper">
+          Седона — небольшой городок в Аризоне, заслуживающий большего!
+        </h2>
         <p>Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!</p>
       </section>
 
       <section class="about">
         <h2 class="visually-hidden">Премущества</h2>
         <ul class="about-list">
-          <li class="about-item">
-            <h3>Настоящий городок</h3>
+          <li class="about-item color-blue">
+            <h3 class="title">Настоящий городок</h3>
             <p>Седона — не аттракцион для туристов, там течёт своя жизнь</p>
             <img src="img/town.png" alt="Настоящий городок" />
           </li>
-          <li class="about-item">
-            <h3>Небольшая площадь</h3>
+          <li class="about-item color-lightgrey">
+            <h3 class="about-title">Небольшая площадь</h3>
             <p>Все достопримечательности находятся очень близко</p>
           </li>
-          <li class="about-item">
-            <h3>Красивая дорога</h3>
+          <li class="about-item color-grey">
+            <h3 class="about-title">Красивая дорога</h3>
             <p>Ехать в Седону из Лас-Вегаса совсем не скучно!</p>
           </li>
-          <li class="about-item">
-            <h3>Мало туристов</h3>
+          <li class="about-item color-lightgrey">
+            <h3 class="about-title">Мало туристов</h3>
             <p>Большинство едет в Гранд Каньон и толпится там</p>
           </li>
-          <li class="about-item">
+          <li class="about-item color-blue">
             <img src="img/bridge.png" alt="Мост Дьявола" />
-            <h3>Там есть мост дьявола</h3>
+            <h3 class="about-title">Там есть мост дьявола</h3>
             <p>Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
           </li>
         </ul>
       </section>
 
       <section class="advantages">
-        <h2>Приезжайте в Седону отдохнуть в комфорте и уюте!</h2>
+        <h2 class="title-upper">
+          Приезжайте в Седону отдохнуть в комфорте и уюте!
+        </h2>
         <p>Опытный персонал и качественное обслуживание!</p>
         <ul class="advantages-list">
-          <li class="advantages-item">
+          <li class="advantages-item color-grey">
             <img src="img/house.svg" alt="" />
-            <h3>Жильё</h3>
+            <h3 class="advantages-title">Жильё</h3>
             <p>Рекомендуем пожитьв настоящем мотеле, всё как в кино!</p>
           </li>
-          <li class="advantages-item">
+          <li class="advantages-item color-lightgrey">
             <img src="img/food.svg" alt="" />
-            <h3>Еда</h3>
+            <h3 class="advantages-title">Еда</h3>
             <p>
               Всегда заказывайте топовый фирменный бургер, вы не разочаруетесь!
             </p>
           </li>
-          <li class="advantages-item">
+          <li class="advantages-item color-grey">
             <img src="img/souvenirs.svg" alt="" />
-            <h3>Сувениры</h3>
+            <h3 class="advantages-title">Сувениры</h3>
             <p>Не только китайского, но и настоящего местного производства!</p>
           </li>
         </ul>
       </section>
 
       <section class="appointment">
-        <h2>Заинтересовались?</h2>
+        <h2 class="title-upper">Заинтересовались?</h2>
         <p>
           Укажите предполагаемые даты поездки,и мы покажем вам лучшие
           предложения гостиниц в Седоне
@@ -117,7 +126,7 @@
       </section>
 
       <section class="subscribe">
-        <h2>Подпишитесь на рассылку</h2>
+        <h2 class="title-upper">Подпишитесь на рассылку</h2>
         <p>
           Только полезная информация и никакого спама, честное бойскаутское!
         </p>
@@ -140,20 +149,20 @@
         <h2 class="visually-hidden">Социальные сети</h2>
         <ul class="footer-social-list">
           <li class="footer-social-item">
-            <a class="button" href="#">
-              <img src="img/vk.svg" src="">
+            <a href="#">
+              <img src="img/vk.svg" src="" />
               <span class="visually-hidden">ВКонтакте</span>
             </a>
           </li>
           <li class="footer-social-item">
-            <a class="button" href="#">
-              <img src="img/tlg.svg" src="">
+            <a href="#">
+              <img src="img/tlg.svg" src="" />
               <span class="visually-hidden">Телеграм</span>
             </a>
           </li>
           <li class="footer-social-item">
-            <a class="button" href="#">
-              <img src="img/YouTube.svg" src="">
+            <a href="#">
+              <img src="img/YouTube.svg" src="" />
               <span class="visually-hidden">YouTube</span>
             </a>
           </li>
